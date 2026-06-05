@@ -7,8 +7,8 @@ Finds the value at given path in the specified object.
 
 #### Params
 
-- **Object** `obj`: The input object.
-- **String** `path`: The path to the value you want to find.
+- **object** `obj`: The input object.
+- **string** `path`: The path to the value you want to find.
 
 #### Return
 - **Anything** The path value.

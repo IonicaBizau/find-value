@@ -74,17 +74,17 @@ yarn add find-value
 
 
 ```js
-const findValue = require("find-value");
+import findValue from "find-value";
 
 // Some random object :)
 const obj = {
     location: {
-        planet: "Mars"
-      , town: "Somewhere"
-    }
-  , names: [
-        { first: "Alice", age: 19 }
-      , { first: "Bob", age: 20 }
+        planet: "Mars",
+        town: "Somewhere"
+    },
+    names: [
+        { first: "Alice", age: 19 },
+        { first: "Bob", age: 20 }
     ]
 };
 
@@ -114,6 +114,27 @@ console.log(findValue(obj, "something.that.does.not.exist"));
 
 
 
+## :memo: Documentation
+
+
+### `findValue(obj, path)`
+Finds the value at given path in the specified object.
+
+#### Params
+
+- **object** `obj`: The input object.
+- **string** `path`: The path to the value you want to find.
+
+#### Return
+- **Anything** The path value.
+
+
+
+
+
+
+
+
 
 ## :question: Get Help
 
@@ -124,26 +145,6 @@ There are few ways to get help:
  1. Please [post questions on Stack Overflow](https://stackoverflow.com/questions/ask). You can open issues with questions, as long you add a link to your Stack Overflow question.
  2. For bug reports and feature requests, open issues. :bug:
  3. For direct and quick help, you can [use Codementor](https://www.codementor.io/johnnyb). :rocket:
-
-
-
-
-
-
-
-## :memo: Documentation
-
-
-### `findValue(obj, path)`
-Finds the value at given path in the specified object.
-
-#### Params
-
-- **Object** `obj`: The input object.
-- **String** `path`: The path to the value you want to find.
-
-#### Return
-- **Anything** The path value.
 
 
 
@@ -192,21 +193,6 @@ Thanks! :heart:
 
 
 
-
-
-
-## :dizzy: Where is this library used?
-If you are using this library in one of your projects, add it in this list. :sparkles:
-
- - `@acegoal07/json-editor`
- - `arr-obj`
- - `bloggify-sequelize-datatable-views`
- - `edit-json-file`
- - `flow-api`
- - `lien`
- - `np-init`
- - `packy`
- - `ship-release`
 
 
 
