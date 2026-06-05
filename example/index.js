@@ -1,14 +1,14 @@
-const findValue = require("../lib");
+import findValue from "../lib/index.js";
 
 // Some random object :)
 const obj = {
     location: {
-        planet: "Mars"
-      , town: "Somewhere"
-    }
-  , names: [
-        { first: "Alice", age: 19 }
-      , { first: "Bob", age: 20 }
+        planet: "Mars",
+        town: "Somewhere"
+    },
+    names: [
+        { first: "Alice", age: 19 },
+        { first: "Bob", age: 20 }
     ]
 };
 
