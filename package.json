@@ -1,6 +1,6 @@
 {
   "name": "find-value",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Find object values by passing the path as string.",
   "main": "lib/index.js",
   "type": "module",
